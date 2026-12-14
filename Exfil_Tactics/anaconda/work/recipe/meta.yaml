@@ -1,0 +1,12 @@
+package:
+  name: exfilcanary
+  version: "1.0"
+
+build:
+  number: 0
+  script: |
+    mkdir -p "$PREFIX/share/exfilcanary"
+    cp "$RECIPE_DIR/canary.txt" "$PREFIX/share/exfilcanary/"
+
+about:
+  summary: Egress/DLP test canary - authorized engagement only

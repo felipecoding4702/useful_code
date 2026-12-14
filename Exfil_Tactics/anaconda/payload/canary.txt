@@ -1,0 +1,3 @@
+EXFIL TEST CANARY - authorized engagement - do not use in production
+marker: ANACONDA-CHNL-20261202
+fake-secret: AZURE-DEVOPS-TOKEN-DEADBEEF0123456789
