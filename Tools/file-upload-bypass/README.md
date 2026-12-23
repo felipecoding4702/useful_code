@@ -10,7 +10,7 @@ variants without touching disk — some tricks below only exist on the wire).
 | File | What it is | Beats a validator that... |
 |---|---|---|
 | `php.xlsx` | valid ZIP (PK\x03\x04) with PHP echo-alert stored inside + appended after EOCD | only checks magic bytes / "is zip" |
-| `php_real.xlsx` | fully valid Excel 2007+ workbook (`file` reports "Microsoft Excel 2007+", openpyxl parses) + PHP echo-alert appended after zip tail | actually opens/parses the spreadsheet |
+| `php_real.xlsx` | fully valid Excel 2007+ workbook (`file` reports "Microsoft Excel 2007+", openpyxl parses; `Cadastro` sheet with CNPJ / Data_Referencia columns) + PHP echo-alert appended after zip tail | actually opens/parses the spreadsheet |
 | `cmd.xlsx` | bare `PK\x03\x04` header + raw `<script>alert('XSS')</script>` — the no-tools version, rebuildable on locked cmd.exe (below) | sniffs first bytes only (file/finfo/mime) |
 | `cmd_real.xlsx` | valid workbook + raw `<script>alert('XSS')</script>` appended after zip tail | actually opens/parses the spreadsheet |
 | `xss_real.xlsx` | valid workbook + `<script>` / `<svg onload>` appended | same, for stored-XSS via preview/render |
