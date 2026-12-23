@@ -38,7 +38,9 @@ and empty `filename=""`.
 ## 3. Reference samples (verified in past labs)
 - `xssdocument inflado 22.pdf` — XSS-inflated PDF (JS/OpenAction, bloated to bypass size checks)
 - `xssdocument inflado 22.pdf%00.xlsx` / `...%00.txt` — same PDF, null-byte rename to allowed ext
-- `test.php%00.pdf`, `exploit.php%00.csv` — original %00 proofs from the "Arquivos mals" kit
+- (removed: `test.php%00.pdf` in-band alert marker and `exploit.php%00.csv` OOB fsockopen proof —
+  same %00 technique as `shell.php%00.xlsx`, kept only in the local "Arquivos mals" backup; this
+  repo carries shells, not exploit stubs)
 - `xss_byteimg.png` — valid 1x1 PNG with `<script>` in tEXt chunk AND after IEND (passed
   finfo + `getimagesize()`, see `magic_bytes_notes.txt`)
 - `magic_bytes_notes.txt` — PDF-as-GIF and XSS-in-PNG recipes with verification results
